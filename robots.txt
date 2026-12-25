@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sagiyoke.process-craft-ai.com/sitemap.xml

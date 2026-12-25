@@ -1,0 +1,18 @@
+:root{--ink:#12241F;--paper:#F0F7F3;--card:#fff;--cool:#0B6E5B;--hot:#E4472B;--sub:#51655E}
+@media (prefers-color-scheme:dark){:root{--ink:#EAF3EF;--paper:#0E1714;--card:#1A2723;--sub:#A3B5AE;--cool:#5FCDB1;--hot:#FF7A61}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:16px 20px}
+header{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--ink);text-decoration:none}.brand img{border-radius:10px}
+a{color:var(--cool)}
+.hero{text-align:center;padding:24px 0}.hero img{border-radius:26px;max-width:100%;height:auto}.hero h1{margin:12px 0 0;font-size:34px}
+.sub{color:var(--sub);margin:0 0 16px;font-weight:600}
+section,main>h2{margin-top:24px}h2{font-size:1.2em;margin-top:2em}ul{padding-left:1.2em}li{margin:8px 0}.date{color:var(--sub);font-size:14px}
+dl dt{font-weight:700;margin-top:1.2em}dl dd{margin:4px 0 0}
+.note{background:var(--card);border-left:4px solid var(--hot);padding:12px 16px;border-radius:8px}
+footer{border-top:1px solid rgba(127,127,127,.25);font-size:14px;color:var(--sub)}footer nav{display:flex;flex-wrap:wrap;gap:16px}footer a{color:var(--sub)}
+.cta{font-weight:700;background:var(--cool);color:#fff;text-decoration:none;border-radius:999px;padding:12px 28px;display:inline-block}
+.feature{display:flex;gap:24px;align-items:center}.feature img{width:220px;max-width:36%;height:auto}.feature h2{margin-top:0}.feature div{flex:1;min-width:0}
+h3{font-size:1.05em;margin:1.6em 0 .4em}ol{padding-left:1.4em}
+@media (max-width:560px){.feature{flex-direction:column;gap:4px;text-align:left}.feature img{max-width:200px}}
+@media (prefers-color-scheme:dark){.cta{color:#0E1714}}
